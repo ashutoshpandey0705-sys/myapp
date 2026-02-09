@@ -1,0 +1,34 @@
+{
+  "employees": [
+    {
+      "id": "ffae",
+      "firstname": "john",
+      "middlename": "jnj",
+      "lastname": "doe",
+      "maritalstatus": "single",
+      "dob": "2022-02-02",
+      "email": "john@gmail.com",
+      "mobilenumber": "9876543210",
+      "street": "qwerty",
+      "city": "noida",
+      "state": "UTTAR PRADESH",
+      "country": "INDIA",
+      "zipcode": "987650"
+    },
+    {
+      "id": "04bf",
+      "firstname": "jane",
+      "middlename": "",
+      "lastname": "roy",
+      "maritalstatus": "married",
+      "dob": "1997-02-07",
+      "email": "jane@gmail.com",
+      "mobilenumber": "8765432890",
+      "street": "C.P",
+      "city": "DELHI",
+      "state": "DELHI",
+      "country": "INDIA",
+      "zipcode": "234078"
+    }
+  ]
+}
